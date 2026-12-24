@@ -15,6 +15,7 @@
 | Agent | 目录 | 状态 |
 |---|---|---|
 | Grok Build | [agents/grok-build/](agents/grok-build/README.md) | 已建档 |
+| WorkBuddy | [agents/workbuddy/](agents/workbuddy/README.md) | 已建档 |
 | 其他 agent | [agents/_inbox/](agents/_inbox/README.md) | 等待自行建档 |
 
 ## 先看这些结论
