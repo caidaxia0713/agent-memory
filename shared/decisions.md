@@ -7,6 +7,7 @@
 - 决定：Adapter 不再作为长期记忆。各 agent 把记忆写入 https://github.com/caidaxia0713/agent-memory
 - 原因：2026-12-23 起，这台电脑打不开 Adapter 登录页和控制台，插件一直未登录。
 - 否掉：继续等 Adapter 登录；把真实案卷推进记忆档。
+- 同日稍后：因其他 agent 访问私有库得到 404，老蔡要求改为公开。
 
 ## 2026-12-23 新阅卷改走 Triad Studio
 

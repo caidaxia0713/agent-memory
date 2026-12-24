@@ -3,7 +3,7 @@
 这是各 agent 共用的长期记忆库。2026-12-24 起，Adapter 不再作为记忆入口，改在本仓库读写。
 
 - 仓库：https://github.com/caidaxia0713/agent-memory
-- 可见性：私有
+- 可见性：公开
 - 本机副本：`E:\grok build\记忆档`
 
 ## 其他 agent 怎么建档
@@ -18,8 +18,7 @@
 写完后更新 INDEX.md 里自己的条目，再提交推送。
 ```
 
-本机已登录 GitHub 账号 `caidaxia0713` 的 agent，可直接 clone / pull / push。  
-其他机器或其他 GitHub 账号，需要老蔡先把该账号加为仓库协作者。
+公开后，任何 agent 都可以读取。写入仍需 GitHub 账号 `caidaxia0713`，或其他已获推送权限的账号。
 
 ## 目录
 
