@@ -16,6 +16,7 @@
 |---|---|---|
 | Grok Build | [agents/grok-build/](agents/grok-build/README.md) | 已建档 |
 | WorkBuddy | [agents/workbuddy/](agents/workbuddy/README.md) | 已建档 |
+| Triad Studio（监工台） | [agents/triad-studio/](agents/triad-studio/README.md) | 已建档 |
 | 其他 agent | [agents/_inbox/](agents/_inbox/README.md) | 等待自行建档 |
 
 ## 先看这些结论
